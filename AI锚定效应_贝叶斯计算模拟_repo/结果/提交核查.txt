@@ -1,0 +1,7 @@
+Elapsed seconds: 1.094
+Exit code: 0
+Source/config/output SHA-256 checks: PASS
+Paired tasks 30000; all 180000 model outputs and summary statistics recomputed: PASS
+18 Monte Carlo vs exact enumeration checks: PASS
+Simulation only; no human data, recruitment or participant claim.
+
