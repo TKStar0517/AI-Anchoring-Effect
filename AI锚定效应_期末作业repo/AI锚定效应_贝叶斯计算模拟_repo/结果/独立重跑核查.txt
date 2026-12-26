@@ -1,0 +1,15 @@
+说明：以下为初始Linux独立运行阶段的同环境重复运行记录。所列哈希属于该阶段的输出，Windows正式运行结果以run_manifest.json为准。
+独立重跑复核：只复制程序目录至空工作区，执行完整run_workshop.py；测试、模拟、提交核查成功。
+原始及新生成的七份CSV逐字节对比：
+exact_expectations.csv: PASS, SHA-256=75b1be9ba841c68f80f494921c6ca32f7df90911a1760f657c5812d924fc84f4
+model_outputs.csv: PASS, SHA-256=02073f061dc216f88525d3064e34aca40347d5f6bc6fcda16019f79345a7681f
+model_summary.csv: PASS, SHA-256=90d46852cbd9495647256b24e11dca5491e94e4fe3c9ca23d29461dc000f6e9c
+reliability_checks.csv: PASS, SHA-256=acac9eb5a0ec2b6688f03172b3a3c20c801c70473a120a17c179afe9f60c189a
+seed_repeats.csv: PASS, SHA-256=4615739a46e3110e26c61fe86075c1f9bc5bc126b6c2ef7345fef6afabedc1e6
+sensitivity_grid.csv: PASS, SHA-256=dcaddfb7d892f1882f7cf227fd2552ac5e3a14b409ac462a94726bf9d3fc48fc
+simulated_tasks.csv: PASS, SHA-256=3762fab451fdcd4576b6ced4b2f9f6588cbd200d1e7b707e8443b2c5360869a0
+figure1_anchoring_gap.png: PASS, 同环境逐字节一致
+figure2_evidence_strength.png: PASS, 同环境逐字节一致
+figure3_accuracy.png: PASS, 同环境逐字节一致
+figure4_sensitivity.png: PASS, 同环境逐字节一致
+复核中未使用本包原结果目录，不涉及真人数据。不同软件环境可能产生浮点或PNG渲染差异。

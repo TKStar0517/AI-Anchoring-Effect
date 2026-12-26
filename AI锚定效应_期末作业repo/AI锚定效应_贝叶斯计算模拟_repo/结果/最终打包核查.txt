@@ -1,0 +1,38 @@
+最终打包独立核查记录（2026-12-26）
+执行环境：Linux / Python 3.12.16 / NumPy 2.3.5 / Matplotlib 3.10.8
+本记录为最终打包时独立环境的真实复核，不替代组员Windows正式运行日志。
+
+1. 原提交结果保留：12项源代码、参数和依赖文件，以及11项正式输出的SHA-256均与上传压缩包和Windows运行清单一致。7份CSV及4张结果图未修改。
+2. 最终目录提交核查与单元测试：
+Source/config/output SHA-256 checks: PASS
+Paired tasks 30000; all 180000 model outputs and summary statistics recomputed: PASS
+18 Monte Carlo vs exact enumeration checks: PASS
+Simulation only; no human data, recruitment or participant claim.
+test_anchored_tracks_prior (test_models.Tests.test_anchored_tracks_prior) ... ok
+test_bounds_and_invalid (test_models.Tests.test_bounds_and_invalid) ... ok
+test_cognitive_full_weights_match_ai (test_models.Tests.test_cognitive_full_weights_match_ai) ... ok
+test_evidence_direction (test_models.Tests.test_evidence_direction) ... ok
+test_expected_brier_optimum (test_models.Tests.test_expected_brier_optimum) ... ok
+test_hand_calculation (test_models.Tests.test_hand_calculation) ... ok
+test_neutral_invariant (test_models.Tests.test_neutral_invariant) ... ok
+test_seed_reproducible (test_models.Tests.test_seed_reproducible) ... ok
+test_symmetry_and_exact (test_models.Tests.test_symmetry_and_exact) ... ok
+test_unbiased_full_evidence_matches_normative (test_models.Tests.test_unbiased_full_evidence_matches_normative) ... ok
+test_zero_evidence (test_models.Tests.test_zero_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.026s
+
+OK
+3. 跨环境独立重跑：仅复制程序目录到空目录执行run_workshop.py；11项单元测试、30000组模拟任务、180000次模型判断和18项精确枚举核查均通过。重跑输出仅用于复核，不覆盖Windows原始结果。
+4. 7份CSV逐行核对：非数值字段严格相同，数值字段使用相对及绝对容差1e-10。
+exact_expectations.csv: 18行，PASS；最大绝对差 7.1054e-15
+model_outputs.csv: 30000行，PASS；最大绝对差 1.1102e-16
+model_summary.csv: 18行，PASS；最大绝对差 7.1054e-15
+reliability_checks.csv: 18行，PASS；最大绝对差 7.1054e-15
+seed_repeats.csv: 9行，PASS；最大绝对差 1.4211e-14
+sensitivity_grid.csv: 66行，PASS；最大绝对差 1.0658e-14
+simulated_tasks.csv: 30000行，PASS；最大绝对差 0
+5. 四张原始PNG与Windows运行清单哈希一致；独立Linux重跑另生成四张PNG，由于系统渲染和软件版本不同，不要求跨平台图片逐字节一致。
+6. 目录清理：删除所有__pycache__和.pyc，保留程序、结果、README.md三项；正式运行日志仅隐去本机绝对路径，退出码、执行时间和输出统计不变。
+结论：最终提交材料结构完整，正式运行输出及计算结果通过复核。

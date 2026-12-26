@@ -1,0 +1,89 @@
+{
+  "status": "SUCCESS | SIMULATION ONLY",
+  "python": "3.12.10",
+  "platform": "Windows",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "elapsed_seconds": 2.649,
+  "parameters": {
+    "seed": 20261223,
+    "episodes_per_n": 5000,
+    "main_n": 6,
+    "sample_sizes": [
+      2,
+      4,
+      6,
+      10,
+      20,
+      50
+    ],
+    "true_prior_A": 0.5,
+    "red_given_A": 0.6,
+    "red_given_B": 0.4,
+    "anchors": [
+      0.25,
+      0.75
+    ],
+    "cognitive_alpha": 0.5,
+    "cognitive_beta": 0.5,
+    "neutral_prior_weight": 0.0,
+    "anchored_prior_weight": 1.0,
+    "sensitivity_alpha": [
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+    ],
+    "sensitivity_beta": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "sensitivity_lambda": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5
+    ],
+    "repeat_seeds": [
+      20261224,
+      20261225,
+      20261226
+    ]
+  },
+  "tasks": 30000,
+  "predictions": 180000,
+  "source_sha256": {
+    "parameters.json": "16bf8518ebcc854367dc1448a01cd02ca59ca64674381563c2f540f7a1578207",
+    "bayesian_ai.py": "388112ea0d5323c910dfecb4e3226e1c4683acfa2dad36573fb4d768177947b7",
+    "cognitive_model.py": "c881aff69ee0a39830aad2f305ae7cfc63f10651f5d4a9c7bc79a29cc5ae5afd",
+    "generate_data.py": "bd78ff4bb180467f0383a5fc8837d4e3d7a3e37a13a1b64ff789dc5aa712f9bc",
+    "analyze_results.py": "5eee6cded910534d013a99a743f1af26fa8bc6237ba7f34d24c31c463bfc63b6",
+    "plot_results.py": "52bcbe09dca835644c53a345872b1ccd89c08225598d19595edfba8fb076bac7",
+    "run_simulation.py": "192431a0bb7cf1d8a4404979a8190a67cbd51c8daa2f6b0c8d38ca8e745ba164",
+    "run_workshop.py": "43f73a96b1d5d37139fc3a62ce35e309776c350469bce4eec70c100a386e2a01",
+    "check_submission.py": "447103560afc28e8966feecbbfe8d1915cba34631edefef754f02aeb51a3ea65",
+    "tests/test_models.py": "ba4e5a581d353ea2205aee645b45a70d2807af074fcd028b841c0deda75fb7f1",
+    "requirements.txt": "a5b743f043931b9c946aa9a447166b78b228430d9d9a1fb1c91758b2755cfda3",
+    "requirements-tested.txt": "3647828eff15d5f3116c94134ee0b9770b5a64c9be044d7ea111aa9daf17fce7"
+  },
+  "output_sha256": {
+    "simulated_tasks.csv": "3762fab451fdcd4576b6ced4b2f9f6588cbd200d1e7b707e8443b2c5360869a0",
+    "model_outputs.csv": "c326b101c16611e993bd0608ef7a87c60bbb88f0da113a2fd0e78cac7af488fa",
+    "model_summary.csv": "6e0f9d839a77606fc08e50dcbecf9b37a8972708eb02357b485f05fc61c021ca",
+    "exact_expectations.csv": "a6ae2cefc7d8e7615b06bd1c9eb3a6d4351dff0c0ceedcb65c23ac3397d242cf",
+    "sensitivity_grid.csv": "70c87e5c2ef390bc07e24a20262d8b25d4f04e99a8065b7da3f1bcb3818e1ab7",
+    "seed_repeats.csv": "0ea9971f4737bf8f70579145503c233d52075f335da8e88c584db09e02b65006",
+    "reliability_checks.csv": "8afe3c5188072a978bbff803974138feb4ac6ec7c6794aa85000e8c25b32f3fa",
+    "figure1_anchoring_gap.png": "004910a3713465436ce609dca2168b38f6ae13182f140525a87dfd622b40978b",
+    "figure2_evidence_strength.png": "91cf7f4b88cff740760ec179819acd61ef43c1c016a8bdd7c7e12a80ee48ea9a",
+    "figure3_accuracy.png": "bad1db5b015dc388072b72103b04b2e61a2c06b1305828fe9f505b0509cd590f",
+    "figure4_sensitivity.png": "c806cb8ead97400ea935fc24f4c9c3e42b6dbaa150da102c186858ae12b74f5b"
+  }
+}
